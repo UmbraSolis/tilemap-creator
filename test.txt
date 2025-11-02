@@ -1,0 +1,14 @@
+# map.py
+
+# MAP_LAYOUT – przyk³adowy uk³ad p³ytek (1-indeksowany).
+# Mo¿esz dodaæ dopisek "center" do komórki, np. "5 center", aby oznaczyæ punkt odniesienia.
+MAP_LAYOUT = { (24, 19): 5, (24, 20): 5, (24, 21): 2, (25, 19): 5, (25, 20): 5, (25, 21): 5, (26, 19): 5, (26, 20): 2, (26, 21): 2 }
+
+# MAP_COLLISION – przyk³adowy uk³ad kolizji (0 – brak, 1 – kolizja)
+MAP_COLLISION = { (24, 19): 1, (24, 20): 0, (24, 21): 0, (25, 19): 1, (25, 20): 0, (25, 21): 0, (26, 19): 1, (26, 20): 0, (26, 21): 0 }
+
+# MAP_DECORATIONS – przyk³adowy uk³ad dekoracji (0 – brak, wartoœci >=1 oznaczaj¹ ID dekoracji)
+MAP_DECORATIONS = { (24, 19): 0, (24, 20): 1, (24, 21): 0, (25, 19): 0, (25, 20): 0, (25, 21): 1, (26, 19): 0, (26, 20): 0, (26, 21): 0 }
+
+# MAP_NPC – przyk³adowy uk³ad pozycji NPC (klucze: (kolumna, wiersz), wartoœci: ID NPC)
+MAP_NPC = { (26, 20): 1 }
